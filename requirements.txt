@@ -1,0 +1,19 @@
+# Standalone Person Re-ID inference requirements.
+# This is ALL you need — no PyTorch, no fastreid dependency.
+#
+# ============================================================
+# Pick ONE of the two install options:
+# ============================================================
+#
+# >> CPU only (mọi máy đều chạy được):
+#   pip install -r requirements_inference.txt
+#
+# >> GPU — CUDA (nhanh hơn nhiều, cần NVIDIA GPU + CUDA):
+#   pip install onnxruntime-gpu>=1.14.0 opencv-python>=4.5.0 numpy>=1.21.0
+#   (onnxruntime-gpu thay thế onnxruntime, không cần cài cả hai)
+# ============================================================
+
+onnxruntime>=1.14.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+pillow==12.0.0
